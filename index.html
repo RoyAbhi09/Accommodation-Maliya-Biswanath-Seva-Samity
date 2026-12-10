@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biswanath Seva Samity Accommodation Manager</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="shell">
+ <aside class="side">
+  <div class="brand"><small>Jai Shree Mataji</small><b>Christmas Puja 2026<br>at Maliya</b><span>Biswanath Seva Samity<br>Accommodation Manager</span></div>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="who" id="who"></div>
+ </aside>
+ <div class="content">
+  <header class="top"><div><h1 id="ptitle">Loading</h1><p id="psub"></p></div></header>
+  <main>
+   <div id="load"><div class="sk" style="width:40%"></div><div class="sk"></div><div class="sk" style="width:75%"></div></div>
+
+   <section id="vFind" hidden>
+    <div class="panel hero"><h2>Find your room</h2><p>Type your name or registration number</p>
+     <form id="ff" class="finder"><input id="fq" required minlength="2" maxlength="60" autocomplete="off" placeholder="Name or registration number" aria-label="Name or registration number"><button class="btn" type="submit">Search</button></form>
+     <div id="fres" aria-live="polite"></div></div>
+    <div class="panel" id="bcard"><h2>Who is staying where</h2><p class="mut">Building-wise allocations at Biswanath Seva Samity (view only)</p>
+     <div class="tablewrap"><table class="grid" id="bsum"></table></div>
+     <div class="seg" id="btabs"></div><p class="mut" id="bhead"></p>
+     <div class="tablewrap"><table class="grid"><thead><tr><th>Room</th><th>Name</th><th>ID</th></tr></thead><tbody id="btb"></tbody></table></div></div>
+   </section>
+
+   <section id="vPeople" hidden>
+    <div class="kpis" id="stats"></div>
+    <div class="seg big" id="types"></div>
+    <div class="bar"><div class="seg" id="tabs"></div>
+     <div class="tools"><input id="pq" type="search" class="in" placeholder="Search name, ID, center or contact" aria-label="Search"><select id="pg" class="in" aria-label="Gender"><option value="">All genders</option><option>Male</option><option>Female</option><option>Other</option></select><button class="btn ghost" id="syncb">Sync registrations</button></div></div>
+    <p class="mut" id="pcount"></p><div id="plist"></div><div id="pmore" class="more"></div>
+   </section>
+
+   <section id="vPay" hidden>
+    <div class="kpis" id="pstats"></div>
+    <div class="bar"><div class="seg" id="ptabs"></div><div class="tools"><input id="yq" type="search" class="in" placeholder="Search reg. ID, name, center or transaction" aria-label="Search payments"></div></div>
+    <p class="mut" id="ycount"></p><div class="tablewrap"><table class="grid"><thead><tr><th>Reg.</th><th>Type</th><th>Center</th><th>People</th><th>Amount</th><th>Received</th><th>Transaction</th><th>Status</th><th></th></tr></thead><tbody id="ytb"></tbody></table></div>
+   </section>
+
+   <section id="vRooms" hidden>
+    <div class="kpis" id="rstats"></div>
+    <div class="tablewrap" style="margin-bottom:16px"><table class="grid" id="rbld"></table></div>
+    <div class="bar"><div class="tools"><input id="rq" type="search" class="in" placeholder="Search room or name" aria-label="Search rooms"><select id="rb" class="in" aria-label="Building"></select>
+     <select id="ra" class="in" aria-label="Availability"><option value="">All rooms</option><option value="free">Has space</option><option value="full">Filled up</option></select>
+     <select id="rf" class="in" aria-label="Floor"><option value="">Any floor</option><option>Ground</option><option>First</option></select><select id="rg" class="in" aria-label="Geyser"><option value="">Geyser: any</option><option>Yes</option><option>No</option></select></div></div>
+    <details class="bulk"><summary>Set building for the rooms shown</summary><div class="tools"><select id="bb" class="in" aria-label="Building"></select><button class="btn ghost" id="bapply">Apply</button></div></details>
+    <p class="mut" id="rcount"></p><div class="tablewrap"><table class="grid"><thead><tr><th>Building</th><th>Room</th><th>Floor</th><th>Geyser</th><th>Capacity</th><th>Allocated</th><th>Left</th><th>Staying</th><th>Key handed over first to</th><th></th></tr></thead><tbody id="rtb"></tbody></table></div>
+   </section>
+  </main>
+  <footer id="foot"></footer>
+ </div>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="pdlg"><div class="dw" id="pbody"></div></dialog>
+<dialog id="edlg"><div class="dw"><h3 id="et"></h3><form id="ef"><input type="hidden" id="eid">
+ <div class="row"><div><label for="eb">Building</label><select id="eb" class="in"></select></div><div><label for="eg">Gender rule</label><select id="eg" class="in"><option value="">Any</option><option>Male</option><option>Female</option></select></div></div>
+ <div class="row"><div><label for="e1">Capacity (beds)</label><input id="e1" class="in" type="number" min="0" max="500"></div><div><label for="e2">Floor</label><input id="e2" class="in" type="number" min="0" max="500"></div><div><label for="e3">Maximum</label><input id="e3" class="in" type="number" min="0" max="500"></div></div>
+ <div class="row"><div><label for="eL">Floor location</label><select id="eL" class="in"><option value="">Not set</option><option>Ground</option><option>First</option></select></div><div><label for="eY">Geyser</label><select id="eY" class="in"><option value="">Not set</option><option>Yes</option><option>No</option></select></div></div>
+ <div class="row"><div><label for="er">Remarks</label><input id="er" class="in" maxlength="80"></div></div>
+ <div class="tools"><button class="btn" type="submit">Save</button><button class="btn ghost" type="button" id="ec">Cancel</button></div></form></div></dialog>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
